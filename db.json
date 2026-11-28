@@ -1,0 +1,695 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "fullName": "Ananya Sharma",
+      "email": "admin@careerconnect.com",
+      "phone": "9820112233",
+      "passwordHash": "demo_fcbf640cc616a092",
+      "role": "admin",
+      "status": "Active",
+      "registrationDate": "2026-01-10",
+      "location": "Bengaluru, Karnataka",
+      "headline": "Portal Administrator & Talent Operations Lead",
+      "summary": "Managing employer verifications, campus drives, job listings, and candidate success operations across India on CareerConnect.",
+      "skills": ["Talent Operations", "Compliance", "Platform Governance", "Analytics"],
+      "education": "MBA, IIM Bangalore",
+      "experience": "7+ years in Recruiting Operations",
+      "resumeName": "Ananya_Sharma_Admin_Profile.pdf"
+    },
+    {
+      "id": "user-2",
+      "fullName": "Aarav Mehta",
+      "email": "aarav@example.com",
+      "phone": "9876543210",
+      "passwordHash": "demo_7dcc9ecaeaf075ec",
+      "role": "user",
+      "status": "Active",
+      "registrationDate": "2026-08-14",
+      "location": "Bengaluru, Karnataka",
+      "headline": "Frontend React Developer",
+      "summary": "Passionate frontend engineer specializing in React, JavaScript ES6+, Bootstrap 5, and accessible UI architecture.",
+      "skills": ["React", "JavaScript", "Bootstrap 5", "HTML5", "CSS3", "REST APIs"],
+      "education": "B.Tech Computer Science, NIT Surathkal",
+      "experience": "3 years building responsive SaaS web applications",
+      "resumeName": "Aarav_Mehta_Resume_2026.pdf"
+    },
+    {
+      "id": "user-3",
+      "fullName": "Priya Nair",
+      "email": "priya@example.com",
+      "phone": "9845011223",
+      "passwordHash": "demo_7dcc9ecaeaf075ec",
+      "role": "user",
+      "status": "Active",
+      "registrationDate": "2026-09-02",
+      "location": "Pune, Maharashtra",
+      "headline": "Product UI/UX Designer",
+      "summary": "Design systems specialist focused on intuitive flows, Figma prototyping, and WCAG accessibility.",
+      "skills": ["Figma", "Design Systems", "User Research", "Prototyping"],
+      "education": "B.Des Interaction Design, IIT Bombay IDC",
+      "experience": "4 years in B2B SaaS product design",
+      "resumeName": "Priya_Nair_Portfolio_CV.pdf"
+    },
+    {
+      "id": "user-4",
+      "fullName": "Rohan Kulkarni",
+      "email": "rohan@example.com",
+      "phone": "9765432109",
+      "passwordHash": "demo_7dcc9ecaeaf075ec",
+      "role": "user",
+      "status": "Active",
+      "registrationDate": "2026-10-05",
+      "location": "Hyderabad, Telangana",
+      "headline": "Python & Backend Engineering Intern",
+      "summary": "Final-year Computer Science student focused on Python, FastAPI, SQL, and cloud data pipelines.",
+      "skills": ["Python", "FastAPI", "PostgreSQL", "Git", "Docker"],
+      "education": "B.Tech Computer Science (2027), IIIT Hyderabad",
+      "experience": "2 summer engineering internships",
+      "resumeName": "Rohan_Kulkarni_Intern_Resume.pdf"
+    },
+    {
+      "id": "user-5",
+      "fullName": "Sneha Iyer",
+      "email": "sneha@example.com",
+      "phone": "9811223344",
+      "passwordHash": "demo_7dcc9ecaeaf075ec",
+      "role": "user",
+      "status": "Active",
+      "registrationDate": "2026-10-22",
+      "location": "Mumbai, Maharashtra",
+      "headline": "Java Backend Software Engineer",
+      "summary": "Backend engineer building resilient UPI and payment microservices with Java 17, Spring Boot, and PostgreSQL.",
+      "skills": ["Java", "Spring Boot", "Microservices", "SQL", "Kafka"],
+      "education": "M.Tech Software Systems, IIT Madras",
+      "experience": "3.5 years in FinTech backend systems",
+      "resumeName": "Sneha_Iyer_Java_Resume.pdf"
+    },
+    {
+      "id": "user-6",
+      "fullName": "Kabir Verma",
+      "email": "kabir@example.com",
+      "phone": "9899001122",
+      "passwordHash": "demo_7dcc9ecaeaf075ec",
+      "role": "user",
+      "status": "Inactive",
+      "registrationDate": "2026-11-01",
+      "location": "Gurugram, Haryana",
+      "headline": "Digital Marketing & SEO Specialist",
+      "summary": "Data-driven growth marketer skilled in organic search, paid acquisition, and lifecycle analytics across Indian D2C brands.",
+      "skills": ["SEO", "Google Analytics", "Content Strategy", "Paid Media"],
+      "education": "BBA Digital Marketing, University of Delhi",
+      "experience": "2 years in SaaS and D2C growth marketing",
+      "resumeName": "Kabir_Verma_Resume.pdf"
+    }
+  ],
+  "companies": [
+    {
+      "id": "comp-1",
+      "name": "VayuCloud Labs",
+      "industry": "Cloud & SaaS",
+      "location": "Bengaluru, Karnataka",
+      "size": "250–500 employees",
+      "founded": "2019",
+      "website": "https://vayucloud.example.in",
+      "openPositions": 14,
+      "initials": "VC",
+      "brandColor": "#2563EB",
+      "status": "Active",
+      "description": "Building developer-first cloud observability and automation tooling from Bengaluru.",
+      "about": "VayuCloud Labs empowers engineering teams across India and globally to monitor distributed services, pinpoint latency bottlenecks, and ship reliable software faster."
+    },
+    {
+      "id": "comp-2",
+      "name": "RupeePulse FinTech",
+      "industry": "FinTech",
+      "location": "Mumbai, Maharashtra",
+      "size": "500–1,000 employees",
+      "founded": "2017",
+      "website": "https://rupeepulse.example.in",
+      "openPositions": 9,
+      "initials": "RP",
+      "brandColor": "#0F172A",
+      "status": "Active",
+      "description": "Real-time UPI payment infrastructure and merchant analytics for Indian commerce.",
+      "about": "RupeePulse FinTech processes millions of secure UPI and card transactions daily for Indian MSMEs, startups, and enterprise treasuries."
+    },
+    {
+      "id": "comp-3",
+      "name": "ChitraCraft Studio",
+      "industry": "Design & Product",
+      "location": "Pune, Maharashtra",
+      "size": "50–200 employees",
+      "founded": "2020",
+      "website": "https://chitracraft.example.in",
+      "openPositions": 7,
+      "initials": "CC",
+      "brandColor": "#14B8A6",
+      "status": "Active",
+      "description": "Human-centered digital product studio crafting multilingual and accessible web apps.",
+      "about": "ChitraCraft Studio partners with fast-growing Indian startups and enterprise innovators to design intuitive digital interfaces and design systems."
+    },
+    {
+      "id": "comp-4",
+      "name": "GyanData AI",
+      "industry": "Data & Analytics",
+      "location": "Hyderabad, Telangana",
+      "size": "100–250 employees",
+      "founded": "2021",
+      "website": "https://gyandata.example.in",
+      "openPositions": 11,
+      "initials": "GD",
+      "brandColor": "#16A34A",
+      "status": "Active",
+      "description": "Enterprise data pipelines and predictive analytics built in Hyderabad.",
+      "about": "GyanData AI turns operational telemetry into clean, actionable business intelligence for retail, logistics, and SaaS engineering teams."
+    },
+    {
+      "id": "comp-5",
+      "name": "BazaarScale Commerce",
+      "industry": "E-Commerce",
+      "location": "Gurugram, Haryana",
+      "size": "200–500 employees",
+      "founded": "2018",
+      "website": "https://bazaarscale.example.in",
+      "openPositions": 8,
+      "initials": "BS",
+      "brandColor": "#F59E0B",
+      "status": "Active",
+      "description": "Headless commerce platform powering India's direct-to-consumer brands.",
+      "about": "BazaarScale Commerce delivers high-speed storefront APIs, pan-India warehouse orchestration, and conversion-focused checkout experiences."
+    },
+    {
+      "id": "comp-6",
+      "name": "Sahayog People Hub",
+      "industry": "HR & Operations",
+      "location": "Noida, Uttar Pradesh",
+      "size": "100–250 employees",
+      "founded": "2020",
+      "website": "https://sahayoghr.example.in",
+      "openPositions": 6,
+      "initials": "SP",
+      "brandColor": "#7C3AED",
+      "status": "Active",
+      "description": "Modern talent acquisition, payroll compliance, and employee engagement software.",
+      "about": "Sahayog People Hub helps Indian organizations streamline hiring, structured onboarding, and statutory payroll workflows."
+    }
+  ],
+  "categories": [
+    { "id": "cat-1", "name": "Frontend Development", "icon": "bi-code-slash", "openRoles": 142, "status": "Active" },
+    { "id": "cat-2", "name": "Backend Development", "icon": "bi-hdd-stack", "openRoles": 118, "status": "Active" },
+    { "id": "cat-3", "name": "Full Stack Development", "icon": "bi-layers", "openRoles": 96, "status": "Active" },
+    { "id": "cat-4", "name": "Java Development", "icon": "bi-cup-hot", "openRoles": 74, "status": "Active" },
+    { "id": "cat-5", "name": "Python Development", "icon": "bi-terminal", "openRoles": 109, "status": "Active" },
+    { "id": "cat-6", "name": "UI/UX Design", "icon": "bi-palette", "openRoles": 83, "status": "Active" },
+    { "id": "cat-7", "name": "Digital Marketing", "icon": "bi-megaphone", "openRoles": 65, "status": "Active" },
+    { "id": "cat-8", "name": "Human Resources", "icon": "bi-people", "openRoles": 54, "status": "Active" }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Senior React Frontend Developer",
+      "companyId": "comp-1",
+      "companyName": "VayuCloud Labs",
+      "companyInitials": "VC",
+      "companyColor": "#2563EB",
+      "categoryId": "cat-1",
+      "category": "Frontend Development",
+      "location": "Bengaluru, Karnataka",
+      "workMode": "Hybrid",
+      "jobType": "Full-Time",
+      "experienceLevel": "Senior",
+      "salary": "₹18 – ₹24 LPA",
+      "salaryNumeric": 2100000,
+      "postedDate": "2026-11-27",
+      "deadline": "2026-12-30",
+      "status": "Active",
+      "featured": true,
+      "skills": ["React", "JavaScript", "Bootstrap 5", "REST APIs"],
+      "description": "Lead frontend architecture for VayuCloud observability dashboards, collaborate closely with product designers, and mentor engineers on performance and accessibility.",
+      "responsibilities": [
+        "Architect modular, reusable React components for high-density analytics views.",
+        "Optimize bundle size, rendering performance, and cross-browser responsiveness.",
+        "Partner with backend API teams to define clean REST contracts and error handling.",
+        "Conduct thorough code reviews and guide junior frontend developers."
+      ],
+      "qualifications": [
+        "4+ years of production experience building modern React and JavaScript (ES6+) applications.",
+        "Strong command of responsive CSS3, Bootstrap 5, and accessible HTML5 semantics.",
+        "Experience integrating RESTful APIs and managing application state cleanly."
+      ]
+    },
+    {
+      "id": "job-2",
+      "title": "Product UI/UX Designer",
+      "companyId": "comp-3",
+      "companyName": "ChitraCraft Studio",
+      "companyInitials": "CC",
+      "companyColor": "#14B8A6",
+      "categoryId": "cat-6",
+      "category": "UI/UX Design",
+      "location": "Pune, Maharashtra",
+      "workMode": "Remote",
+      "jobType": "Full-Time",
+      "experienceLevel": "Mid-Level",
+      "salary": "₹12 – ₹16 LPA",
+      "salaryNumeric": 1400000,
+      "postedDate": "2026-11-25",
+      "deadline": "2026-12-28",
+      "status": "Active",
+      "featured": true,
+      "skills": ["Figma", "Design Systems", "Prototyping", "Accessibility"],
+      "description": "Design intuitive user journeys, interactive prototypes, and accessible component systems for fast-growing Indian SaaS and consumer web products.",
+      "responsibilities": [
+        "Translate product requirements into clear user flows, wireframes, and polished UI mockups.",
+        "Maintain and evolve multi-brand design token libraries in Figma.",
+        "Run usability interviews and synthesize findings into actionable improvements."
+      ],
+      "qualifications": [
+        "2–4 years of product design experience across web and responsive mobile interfaces.",
+        "Portfolio demonstrating user research, visual hierarchy, and system thinking."
+      ]
+    },
+    {
+      "id": "job-3",
+      "title": "Java Spring Boot Engineer",
+      "companyId": "comp-2",
+      "companyName": "RupeePulse FinTech",
+      "companyInitials": "RP",
+      "companyColor": "#0F172A",
+      "categoryId": "cat-4",
+      "category": "Java Development",
+      "location": "Mumbai, Maharashtra",
+      "workMode": "On-Site",
+      "jobType": "Full-Time",
+      "experienceLevel": "Mid-Level",
+      "salary": "₹15 – ₹21 LPA",
+      "salaryNumeric": 1800000,
+      "postedDate": "2026-11-23",
+      "deadline": "2026-12-25",
+      "status": "Active",
+      "featured": true,
+      "skills": ["Java", "Spring Boot", "Microservices", "SQL"],
+      "description": "Build resilient high-throughput UPI settlement microservices and merchant payment APIs powering real-time financial operations.",
+      "responsibilities": [
+        "Design and implement fault-tolerant REST services using Java and Spring Boot.",
+        "Write comprehensive unit and integration tests for critical ledger workflows.",
+        "Monitor service latency, database queries, and operational health metrics."
+      ],
+      "qualifications": [
+        "3+ years of backend engineering with Java 17+ and Spring Boot.",
+        "Solid grasp of relational database design, indexing, and transactional integrity."
+      ]
+    },
+    {
+      "id": "job-4",
+      "title": "Python Backend Intern",
+      "companyId": "comp-4",
+      "companyName": "GyanData AI",
+      "companyInitials": "GD",
+      "companyColor": "#16A34A",
+      "categoryId": "cat-5",
+      "category": "Python Development",
+      "location": "Hyderabad, Telangana",
+      "workMode": "Hybrid",
+      "jobType": "Internship",
+      "experienceLevel": "Entry Level",
+      "salary": "₹35,000 / month",
+      "salaryNumeric": 420000,
+      "postedDate": "2026-11-26",
+      "deadline": "2026-12-20",
+      "status": "Active",
+      "featured": false,
+      "skills": ["Python", "FastAPI", "PostgreSQL", "Git"],
+      "description": "Collaborate with backend engineers in Hyderabad to build data ingestion APIs, automated validation pipelines, and developer tooling.",
+      "responsibilities": [
+        "Implement clean REST endpoints in Python and write automated pytest suites.",
+        "Assist in optimizing SQL queries and data validation workflows.",
+        "Participate in sprint planning and weekly architecture demos."
+      ],
+      "qualifications": [
+        "Currently pursuing or recently completed a B.Tech/MCA/B.Sc degree in Computer Science.",
+        "Strong fundamentals in Python, data structures, and Git version control."
+      ]
+    },
+    {
+      "id": "job-5",
+      "title": "Full Stack JavaScript Developer",
+      "companyId": "comp-1",
+      "companyName": "VayuCloud Labs",
+      "companyInitials": "VC",
+      "companyColor": "#2563EB",
+      "categoryId": "cat-3",
+      "category": "Full Stack Development",
+      "location": "Remote (India)",
+      "workMode": "Remote",
+      "jobType": "Full-Time",
+      "experienceLevel": "Mid-Level",
+      "salary": "₹14 – ₹19 LPA",
+      "salaryNumeric": 1650000,
+      "postedDate": "2026-11-26",
+      "deadline": "2026-12-31",
+      "status": "Active",
+      "featured": false,
+      "skills": ["React", "Node.js", "REST", "Testing"],
+      "description": "Deliver end-to-end features across customer portals, telemetry ingestion services, and GST-compliant self-serve billing workflows.",
+      "responsibilities": [
+        "Build responsive React user interfaces backed by reliable API endpoints.",
+        "Own features from technical specification through testing and rollout."
+      ],
+      "qualifications": [
+        "2+ years of full stack JavaScript experience with React and Node.js.",
+        "Familiarity with authentication patterns, REST APIs, and responsive UI."
+      ]
+    },
+    {
+      "id": "job-6",
+      "title": "Growth & Digital Marketing Specialist",
+      "companyId": "comp-3",
+      "companyName": "ChitraCraft Studio",
+      "companyInitials": "CC",
+      "companyColor": "#14B8A6",
+      "categoryId": "cat-7",
+      "category": "Digital Marketing",
+      "location": "Gurugram, Haryana",
+      "workMode": "Hybrid",
+      "jobType": "Contract",
+      "experienceLevel": "Mid-Level",
+      "salary": "₹8 – ₹11 LPA",
+      "salaryNumeric": 950000,
+      "postedDate": "2026-11-27",
+      "deadline": "2026-12-22",
+      "status": "Active",
+      "featured": false,
+      "skills": ["SEO", "Analytics", "Content Strategy", "Paid Media"],
+      "description": "Drive qualified organic and paid acquisition funnels for B2B SaaS launches and pan-India digital campaigns.",
+      "responsibilities": [
+        "Plan and execute multi-channel SEO, email, and paid social campaigns.",
+        "Analyze funnel conversion metrics and present weekly ROI reports."
+      ],
+      "qualifications": [
+        "2+ years in digital marketing or B2B SaaS growth.",
+        "Hands-on proficiency with analytics dashboards and A/B experimentation."
+      ]
+    },
+    {
+      "id": "job-7",
+      "title": "Backend API Engineer (Node & Go)",
+      "companyId": "comp-5",
+      "companyName": "BazaarScale Commerce",
+      "companyInitials": "BS",
+      "companyColor": "#F59E0B",
+      "categoryId": "cat-2",
+      "category": "Backend Development",
+      "location": "Bengaluru, Karnataka",
+      "workMode": "Hybrid",
+      "jobType": "Full-Time",
+      "experienceLevel": "Senior",
+      "salary": "₹22 – ₹30 LPA",
+      "salaryNumeric": 2600000,
+      "postedDate": "2026-11-18",
+      "deadline": "2026-12-27",
+      "status": "Active",
+      "featured": false,
+      "skills": ["APIs", "Distributed Systems", "Redis", "Docker"],
+      "description": "Architect scalable checkout, ONDC-ready inventory sync, and webhook infrastructure for high-volume Indian storefronts.",
+      "responsibilities": [
+        "Scale low-latency API gateways handling peak festive sale traffic.",
+        "Improve caching, queueing, and observability across core commerce services."
+      ],
+      "qualifications": [
+        "4+ years of experience building distributed backend APIs.",
+        "Strong understanding of caching strategies, message queues, and security."
+      ]
+    },
+    {
+      "id": "job-8",
+      "title": "People Operations & HR Coordinator",
+      "companyId": "comp-6",
+      "companyName": "Sahayog People Hub",
+      "companyInitials": "SP",
+      "companyColor": "#7C3AED",
+      "categoryId": "cat-8",
+      "category": "Human Resources",
+      "location": "Noida, Uttar Pradesh",
+      "workMode": "On-Site",
+      "jobType": "Full-Time",
+      "experienceLevel": "Entry Level",
+      "salary": "₹5.5 – ₹7.5 LPA",
+      "salaryNumeric": 650000,
+      "postedDate": "2026-11-14",
+      "deadline": "2026-12-19",
+      "status": "Active",
+      "featured": false,
+      "skills": ["Recruiting", "Onboarding", "HRIS", "Communication"],
+      "description": "Coordinate candidate interviews, campus hiring drives, onboarding checklists, and employee engagement initiatives.",
+      "responsibilities": [
+        "Schedule candidate interviews and maintain timely applicant communication.",
+        "Facilitate new-hire onboarding orientation and documentation."
+      ],
+      "qualifications": [
+        "1+ year of experience in HR coordination, recruiting, or people operations.",
+        "Excellent written communication and organizational attention to detail."
+      ]
+    },
+    {
+      "id": "job-9",
+      "title": "Frontend Engineering Intern",
+      "companyId": "comp-5",
+      "companyName": "BazaarScale Commerce",
+      "companyInitials": "BS",
+      "companyColor": "#F59E0B",
+      "categoryId": "cat-1",
+      "category": "Frontend Development",
+      "location": "Remote (India)",
+      "workMode": "Remote",
+      "jobType": "Internship",
+      "experienceLevel": "Entry Level",
+      "salary": "₹30,000 / month",
+      "salaryNumeric": 360000,
+      "postedDate": "2026-11-21",
+      "deadline": "2026-12-21",
+      "status": "Active",
+      "featured": false,
+      "skills": ["HTML5", "CSS3", "JavaScript", "React"],
+      "description": "Partner with senior UI engineers to craft responsive storefront components and run mobile performance audits.",
+      "responsibilities": [
+        "Implement responsive UI components using React and Bootstrap 5.",
+        "Fix layout defects across mobile and desktop viewports."
+      ],
+      "qualifications": [
+        "Solid grasp of HTML5, CSS3, JavaScript, and React fundamentals.",
+        "Portfolio or academic projects demonstrating responsive web UI."
+      ]
+    },
+    {
+      "id": "job-10",
+      "title": "Junior Python Data Engineer",
+      "companyId": "comp-4",
+      "companyName": "GyanData AI",
+      "companyInitials": "GD",
+      "companyColor": "#16A34A",
+      "categoryId": "cat-5",
+      "category": "Python Development",
+      "location": "Chennai, Tamil Nadu",
+      "workMode": "Remote",
+      "jobType": "Part-Time",
+      "experienceLevel": "Entry Level",
+      "salary": "₹6 – ₹8.5 LPA",
+      "salaryNumeric": 725000,
+      "postedDate": "2026-11-05",
+      "deadline": "2026-12-18",
+      "status": "Active",
+      "featured": false,
+      "skills": ["Python", "ETL", "SQL", "Pandas"],
+      "description": "Maintain scheduled ETL jobs, clean incoming datasets, and document schema transformations for analytics teams.",
+      "responsibilities": [
+        "Monitor daily ETL pipelines and resolve schema mismatch alerts.",
+        "Write SQL and Python scripts for data quality verification."
+      ],
+      "qualifications": [
+        "1+ year working with Python and SQL in academic or industry projects.",
+        "Strong analytical mindset and clear technical documentation skills."
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1",
+      "userId": "user-2",
+      "jobId": "job-1",
+      "companyId": "comp-1",
+      "appliedDate": "2026-11-20",
+      "status": "Interview Scheduled",
+      "coverLetter": "Built multi-tenant React analytics dashboards for 3 years and excited to contribute to VayuCloud Labs in Bengaluru."
+    },
+    {
+      "id": "app-2",
+      "userId": "user-2",
+      "jobId": "job-5",
+      "companyId": "comp-1",
+      "appliedDate": "2026-11-22",
+      "status": "Under Review",
+      "coverLetter": "Full stack JavaScript experience across React, Node.js, and RESTful integrations."
+    },
+    {
+      "id": "app-3",
+      "userId": "user-2",
+      "jobId": "job-9",
+      "companyId": "comp-5",
+      "appliedDate": "2026-11-18",
+      "status": "Accepted",
+      "coverLetter": "Thrilled to support BazaarScale storefront components and responsive accessibility."
+    },
+    {
+      "id": "app-4",
+      "userId": "user-3",
+      "jobId": "job-2",
+      "companyId": "comp-3",
+      "appliedDate": "2026-11-21",
+      "status": "Shortlisted",
+      "coverLetter": "Four years leading accessible Figma design systems for high-growth SaaS products."
+    },
+    {
+      "id": "app-5",
+      "userId": "user-4",
+      "jobId": "job-4",
+      "companyId": "comp-4",
+      "appliedDate": "2026-11-24",
+      "status": "Pending",
+      "coverLetter": "CS senior at IIIT Hyderabad with FastAPI and PostgreSQL projects eager to join GyanData AI."
+    },
+    {
+      "id": "app-6",
+      "userId": "user-5",
+      "jobId": "job-3",
+      "companyId": "comp-2",
+      "appliedDate": "2026-11-19",
+      "status": "Rejected",
+      "coverLetter": "Experience scaling Spring Boot UPI settlement services in regulated FinTech environments."
+    }
+  ],
+  "savedJobs": [
+    { "id": "save-1", "userId": "user-2", "jobId": "job-2", "savedDate": "2026-11-25" },
+    { "id": "save-2", "userId": "user-2", "jobId": "job-7", "savedDate": "2026-11-26" },
+    { "id": "save-3", "userId": "user-3", "jobId": "job-1", "savedDate": "2026-11-26" }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Aarav Mehta",
+      "role": "Frontend Engineer at VayuCloud Labs, Bengaluru",
+      "rating": 5,
+      "approved": true,
+      "quote": "CareerConnect made tracking my Bengaluru tech interviews effortless. I went from applying to accepting my offer in less than three weeks."
+    },
+    {
+      "id": "test-2",
+      "name": "Priya Nair",
+      "role": "UI/UX Designer at ChitraCraft Studio, Pune",
+      "rating": 5,
+      "approved": true,
+      "quote": "The clean filters and verified Indian employer profiles helped me discover remote design roles that actually matched my portfolio."
+    },
+    {
+      "id": "test-3",
+      "name": "Rohan Kulkarni",
+      "role": "Python Intern at GyanData AI, Hyderabad",
+      "rating": 5,
+      "approved": true,
+      "quote": "As a final-year engineering student, finding genuine paid internships with clear ₹35,000/month stipends was tough until I used CareerConnect."
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "name": "Divya Deshmukh",
+      "email": "divya.deshmukh@example.in",
+      "subject": "Employer Verification Inquiry",
+      "message": "Namaste! We would like to verify our Bengaluru engineering team profile and post three summer internships.",
+      "createdAt": "2026-11-24T10:15:00Z",
+      "read": false
+    },
+    {
+      "id": "msg-2",
+      "name": "Arjun Malhotra",
+      "email": "arjun.malhotra@example.in",
+      "subject": "Application Status Question",
+      "message": "Could you confirm whether my updated PDF resume replaced the earlier upload on my profile?",
+      "createdAt": "2026-11-25T14:40:00Z",
+      "read": true
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-2",
+      "title": "Interview Scheduled",
+      "message": "VayuCloud Labs scheduled your technical interview for Senior React Frontend Developer.",
+      "type": "application",
+      "read": false,
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-2",
+      "title": "New Frontend Roles Available",
+      "message": "3 new React and Frontend Engineering roles in Bengaluru & Remote match your saved skills.",
+      "type": "job",
+      "read": false,
+      "createdAt": "2026-11-25"
+    },
+    {
+      "id": "notif-3",
+      "userId": "user-2",
+      "title": "Profile Tip",
+      "message": "Your candidate profile is 95% complete and visible to verified Indian employers.",
+      "type": "account",
+      "read": true,
+      "createdAt": "2026-11-22"
+    }
+  ],
+  "settings": [
+    {
+      "id": "setting-1",
+      "siteName": "CareerConnect",
+      "tagline": "Connecting Indian Talent with Opportunities",
+      "supportEmail": "support@careerconnect.in",
+      "supportPhone": "+91 80 4123 5678",
+      "defaultTheme": "light",
+      "allowRegistrations": true
+    }
+  ],
+  "trackedApplications": [
+    {
+      "id": "track-1",
+      "userId": "user-2",
+      "companyName": "Razorpay",
+      "jobTitle": "Frontend Software Engineer",
+      "jobLink": "https://razorpay.com/jobs/",
+      "status": "Interviewing",
+      "appliedDate": "2026-11-22",
+      "notes": "Completed recruiter screen in Bengaluru; machine coding round scheduled next week."
+    },
+    {
+      "id": "track-2",
+      "userId": "user-2",
+      "companyName": "Zoho",
+      "jobTitle": "Web Product Developer",
+      "jobLink": "https://www.zoho.com/careers/",
+      "status": "Applied",
+      "appliedDate": "2026-11-25",
+      "notes": "Submitted portfolio link and React design system case study for Chennai/Remote."
+    },
+    {
+      "id": "track-3",
+      "userId": "user-2",
+      "companyName": "Zerodha",
+      "jobTitle": "UI Platform Engineer",
+      "jobLink": "https://zerodha.com/careers/",
+      "status": "Offered",
+      "appliedDate": "2026-11-12",
+      "notes": "Received offer after final architecture review with the Kite web team."
+    }
+  ]
+}

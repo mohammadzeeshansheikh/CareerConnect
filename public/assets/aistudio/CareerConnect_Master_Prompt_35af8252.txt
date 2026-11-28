@@ -1,0 +1,523 @@
+CAREERCONNECT – COMPLETE REACT WEBSITE DEVELOPMENT MASTER PROMPT
+
+PROJECT OVERVIEW Build a complete, professional, modern, and fully
+responsive Job & Internship Management Portal named CareerConnect.
+
+Tagline: Connecting Talent with Opportunities.
+
+CareerConnect is a job portal where candidates can explore job
+opportunities, apply for jobs, save jobs, manage their profiles, and
+track application statuses.
+
+The application must have two roles: 1. Admin 2. User (Job Seeker)
+
+The Admin must have management privileges, including CRUD operations.
+Normal users must have access only to user-related features.
+
+This must be a functional React application, not just a static UI
+design.
+
+1.  STRICT TECHNOLOGY STACK
+
+Use ONLY: - React.js - JavaScript (ES6+) - JSX - Vite - Bootstrap 5 -
+Bootstrap Icons - Axios - JSON Server - React Router DOM - React Hook
+Form - Context API - LocalStorage - HTML5 - CSS3 - ESLint
+
+Do NOT use: - TypeScript - Tailwind CSS - Material UI - Ant Design -
+Redux - Next.js - Express.js - MongoDB - MySQL - Firebase - Supabase -
+jQuery - Other UI frameworks
+
+Use functional components and React Hooks. Use JSX for all React
+components. Use Bootstrap 5 and custom CSS for the complete UI.
+
+2.  PROJECT SETUP
+
+Create the application:
+
+npm create vite@latest career-connect
+
+Select: - Framework: React - Variant: JavaScript
+
+Install dependencies:
+
+npm install npm install react-router react-router-dom npm install
+react-hook-form npm install bootstrap npm install bootstrap-icons npm
+install axios npm install json-server
+
+Development commands:
+
+JSON Server: npx json-server –watch db.json –port 5001
+
+React: npm run dev – –host localhost –port 5000
+
+Application: http://localhost:5000
+
+API: http://localhost:5001
+
+Configure package.json scripts:
+
+“scripts”: { “dev”: “vite –host localhost –port 5000”, “server”:
+“json-server –watch db.json –port 5001”, “build”: “vite build”, “lint”:
+“eslint .”, “preview”: “vite preview” }
+
+Do not overwrite or remove Vite or ESLint configuration unnecessarily.
+
+3.  DESIGN REQUIREMENTS
+
+Create a premium, modern job portal UI.
+
+Design inspiration: - LinkedIn - Indeed - Glassdoor - Modern SaaS
+dashboards
+
+Design style: - Professional and minimal - Clean spacing - Modern
+typography - Attractive job cards - Smooth transitions - Consistent
+border radius - Subtle shadows - Clear visual hierarchy - Professional
+dashboard layouts
+
+Suggested color palette: - Primary: #2563EB - Secondary: #0F172A -
+Accent: #14B8A6 - Background: #F8FAFC - Cards: #FFFFFF - Text: #1E293B -
+Muted: #64748B - Success: #16A34A - Warning: #F59E0B - Danger: #DC2626
+
+Typography: - Poppins - Inter
+
+Responsive requirements: - Mobile phones (320px and above) - Tablets -
+Laptops - Desktop monitors - Large screens
+
+Use Bootstrap Grid System, Flexbox, CSS Grid, and media queries.
+
+Mobile requirements: - Responsive navbar - Collapsible navigation -
+Responsive cards - Mobile-friendly tables - Responsive dashboard
+sidebar - No horizontal overflow - Proper form spacing
+
+4.  MODULE A: PUBLIC WEBSITE
+
+A1. HOME PAGE
+
+Create these sections in order:
+
+1.  Navbar
+    -   CareerConnect logo
+    -   Home
+    -   About
+    -   Find Jobs
+    -   Companies
+    -   Contact
+    -   Login
+    -   Register
+    -   Theme Toggle
+2.  Hero Section
+    -   Attractive headline
+    -   Supporting description
+    -   Job search input
+    -   Location search
+    -   Category dropdown
+    -   Search button
+    -   Attractive illustration or visual
+3.  Popular Categories
+    -   Frontend Development
+    -   Backend Development
+    -   Full Stack Development
+    -   Java Development
+    -   Python Development
+    -   UI/UX Design
+    -   Digital Marketing
+    -   Human Resources
+4.  Featured Jobs
+    -   Job cards
+    -   Company logo
+    -   Job title
+    -   Company name
+    -   Location
+    -   Salary
+    -   Job type
+    -   Apply button
+5.  How It Works
+    -   Create Account
+    -   Find Jobs
+    -   Apply for Jobs
+    -   Get Hired
+6.  Why Choose CareerConnect
+    -   Verified opportunities
+    -   Easy applications
+    -   Career growth
+    -   Application tracking
+7.  Featured Companies
+8.  Latest Jobs
+9.  Career Statistics
+10. Testimonials
+11. Call To Action
+12. Newsletter Subscription
+13. Footer
+
+All dynamic sections must retrieve data through Axios wherever
+applicable.
+
+A2. ABOUT PAGE Include: - About CareerConnect - Mission - Vision -
+Objectives - Why Choose Us - Platform Statistics - Call to Action
+
+A3. JOBS PAGE Include: - Search jobs - Filter sidebar - Job categories -
+Job cards - Sorting - Pagination - Empty state - Loading state
+
+Filters: - Category - Location - Job Type - Experience Level - Salary
+Range - Work Mode - Date Posted
+
+A4. JOB DETAILS PAGE Include: - Job title - Company information - Job
+description - Responsibilities - Required skills - Qualifications -
+Salary - Location - Employment type - Application deadline - Apply Now -
+Save Job - Similar Jobs
+
+A5. COMPANIES PAGE Include: - Search companies - Company cards - Company
+categories - Pagination
+
+A6. COMPANY DETAILS PAGE Include: - Company banner - Company logo -
+Company name - About company - Company information - Available jobs
+
+A7. CONTACT PAGE Include: - Contact information - Contact form - Email -
+Phone - Address - FAQ
+
+Save contact messages in JSON Server.
+
+5.  MODULE B: AUTHENTICATION
+
+Create: 1. Login 2. Registration 3. Forgot Password
+
+LOGIN Fields: - Email - Password - Show/Hide Password - Remember Me -
+Login button
+
+Implement: - Axios authentication request - Loading state - Invalid
+credentials message - Role-based redirection - LocalStorage persistence
+
+REGISTRATION Fields: - Full Name - Email - Phone Number - Password -
+Confirm Password - Terms and Conditions
+
+New registrations must always receive the USER role. Never allow users
+to select or assign themselves the ADMIN role.
+
+AUTHENTICATION CONTEXT
+
+Create AuthContext.jsx.
+
+It should handle: - Current user - Login - Register - Logout -
+Authentication state - Loading state - User role
+
+Use LocalStorage for demo-session persistence.
+
+IMPORTANT SECURITY NOTE: JSON Server is a mock backend. Do not claim
+that frontend password matching or LocalStorage provides secure
+authentication. Never store real passwords in plain text. Keep
+authentication clearly marked as demonstration-only. Production
+authentication requires a secure backend and server-side authorization.
+
+6.  MODULE C: USER DASHBOARD
+
+Create a separate user dashboard layout with a responsive sidebar.
+
+USER SIDEBAR - Dashboard - Browse Jobs - My Applications - Saved Jobs -
+My Profile - Notifications - Change Password - Settings - Logout
+
+C1. USER DASHBOARD Include: - Welcome message - Profile completion -
+Total applications - Pending applications - Accepted applications -
+Rejected applications - Recommended jobs - Recently viewed jobs - Recent
+activity
+
+C2. MY APPLICATIONS Include: - Application statistics - Search - Status
+filters - Application table - Job details - Company name - Applied
+date - Application status - Withdraw application
+
+Application statuses: - Pending - Under Review - Shortlisted - Interview
+Scheduled - Accepted - Rejected - Withdrawn
+
+C3. SAVED JOBS Include: - Saved jobs - Remove saved jobs - Apply now -
+Empty state
+
+C4. MY PROFILE Include: - Profile image - Full name - Email - Phone -
+Location - Professional summary - Skills - Education - Experience -
+Resume upload interface - Edit profile - Save changes
+
+C5. NOTIFICATIONS Include: - Job notifications - Application updates -
+Account notifications - Mark as read - Delete notifications
+
+C6. CHANGE PASSWORD Include: - Current password - New password - Confirm
+password
+
+C7. USER SETTINGS Include: - Account settings - Theme preferences -
+Notification preferences - Privacy settings
+
+7.  MODULE D: ADMIN DASHBOARD
+
+Create a separate admin dashboard with a responsive sidebar.
+
+ADMIN SIDEBAR - Dashboard - Manage Users - Manage Jobs - Manage
+Companies - Manage Categories - Manage Applications - Manage
+Testimonials - Manage Messages - Admin Profile - Settings - Logout
+
+D1. ADMIN DASHBOARD Display: - Total Users - Total Jobs - Total
+Companies - Total Applications - Active Jobs - Pending Applications -
+Recent Users - Recent Jobs - Recent Applications - Application
+Statistics - User Statistics
+
+Use dynamic statistics calculated from JSON Server data.
+
+D2. MANAGE USERS Full CRUD operations: - Create User - View Users - View
+User Details - Edit User - Delete User - Activate User - Deactivate
+User - Search - Filter - Pagination
+
+User fields: - User ID - Full Name - Email - Phone - Role - Registration
+Date - Account Status
+
+D3. MANAGE JOBS Full CRUD operations: - Add Job - View Jobs - View Job
+Details - Edit Job - Delete Job - Activate Job - Deactivate Job -
+Search - Filter - Pagination
+
+Job fields: - Job Title - Company - Category - Location - Job Type -
+Experience Level - Salary - Work Mode - Description - Responsibilities -
+Requirements - Skills - Application Deadline - Job Status
+
+D4. MANAGE COMPANIES Implement: - Add Company - View Companies - Edit
+Company - Delete Company - Search - Filter - Activate/Deactivate
+
+D5. MANAGE CATEGORIES Implement: - Add Category - View Categories - Edit
+Category - Delete Category - Category Status
+
+D6. MANAGE APPLICATIONS Implement: - View Applications - Search
+Applications - Filter Applications - View Applicant - View Job - Update
+Application Status - Delete Application
+
+D7. MANAGE TESTIMONIALS Implement: - Add Testimonial - View
+Testimonials - Edit Testimonial - Delete Testimonial - Approve/Reject
+
+D8. MANAGE CONTACT MESSAGES Implement: - View Messages - Read Message -
+Mark as Read - Delete Message
+
+D9. ADMIN PROFILE Include: - Admin information - Profile picture -
+Email - Phone - Update profile - Change password
+
+D10. ADMIN SETTINGS Include: - Website information - Website name -
+Logo - Theme preferences - Account settings
+
+All admin operations must use Axios and JSON Server.
+
+The UI must not be the only protection. Production systems require
+server-side authorization for all admin operations.
+
+8.  MODULE E: LIGHT/DARK MODE
+
+Create ThemeContext.jsx.
+
+Requirements: - Light theme - Dark theme - Toggle button - Theme
+persistence in LocalStorage - Theme applies globally - Navbar theme
+support - Dashboard theme support - Sidebar theme support - Form theme
+support - Modal theme support - Table theme support
+
+Avoid hardcoding conflicting colors inside individual components. Use
+CSS variables.
+
+9.  MODULE F: FORM VALIDATION
+
+Use React Hook Form. Implement validation for every form.
+
+NAME: - Required - Minimum 3 characters
+
+EMAIL: - Required - Valid email format
+
+PHONE: - Exactly 10 digits
+
+PASSWORD: - Minimum 8 characters - At least one uppercase letter - At
+least one lowercase letter - At least one number - At least one special
+character
+
+CONFIRM PASSWORD: - Must match password
+
+JOB FORM: - Required title - Required company - Required category -
+Required location - Positive salary - Required description - Valid
+application deadline
+
+CONTACT FORM: - Name - Email - Subject - Message
+
+Validation UI: - Inline error messages - Invalid field borders - Success
+notifications - Loading indicators - Prevent duplicate submissions
+
+10. MODULE G: AXIOS AND JSON SERVER
+
+Create a centralized Axios configuration.
+
+File: src/services/api.js
+
+Base URL: http://localhost:5001
+
+Create separate service files: - authService.js - userService.js -
+jobService.js - companyService.js - categoryService.js -
+applicationService.js
+
+Use: - GET - POST - PUT - PATCH - DELETE
+
+Every API request must have proper error handling.
+
+Do not duplicate Axios configuration throughout components.
+
+DB.JSON
+
+Create a complete database with these collections:
+
+{ “users”: [], “jobs”: [], “companies”: [], “categories”: [],
+“applications”: [], “savedJobs”: [], “testimonials”: [], “messages”: [],
+“notifications”: [], “settings”: [] }
+
+Populate realistic dummy data for demonstration.
+
+Include: - One demo admin account - At least five demo users - At least
+ten jobs - At least five companies - At least eight categories - Sample
+applications - Sample testimonials - Sample messages
+
+Maintain proper relationships between userId, jobId, companyId, and
+categoryId.
+
+Use consistent IDs and valid foreign-key-like references.
+
+11. MODULE H: REUSABLE COMPONENTS
+
+Create reusable components: - Navbar - Footer - AdminSidebar -
+UserSidebar - JobCard - CompanyCard - StatCard - SearchBar -
+FilterSidebar - Pagination - DataTable - Modal - ConfirmDialog - Toast -
+Loader - SkeletonLoader - EmptyState - Breadcrumb - FormInput -
+StatusBadge - ThemeToggle - ProtectedRoute - AdminRoute
+
+Avoid writing the same UI code repeatedly.
+
+12. PROJECT FOLDER STRUCTURE
+
+Maintain this structure:
+
+src/ │ ├── assets/ │ ├── components/ │ ├── common/ │ ├── navbar/ │ ├──
+footer/ │ ├── cards/ │ ├── forms/ │ ├── modals/ │ ├── tables/ │ └──
+loaders/ │ ├── pages/ │ ├── public/ │ ├── auth/ │ ├── user/ │ ├── admin/
+│ └── errors/ │ ├── layouts/ │ ├── routes/ │ ├── context/ │ ├──
+services/ │ ├── hooks/ │ ├── utils/ │ ├── styles/ │ ├── App.jsx └──
+main.jsx
+
+Root files: - db.json - package.json - vite.config.js -
+eslint.config.js - index.html
+
+You may add supporting files when genuinely required, but do not
+unnecessarily change the architecture.
+
+13. IMPORTANT DEVELOPMENT RULES
+
+Follow these rules strictly:
+
+1.  Build the application incrementally.
+2.  Never generate the entire project in one response.
+3.  Do not skip any requested section.
+4.  Do not create empty placeholder components.
+5.  Do not use fake buttons.
+6.  Every button must have a working action.
+7.  Every navigation link must work.
+8.  Every CRUD operation must connect to JSON Server.
+9.  Every form must have proper validation.
+10. Every page must be responsive.
+11. Use reusable components.
+12. Use clean and readable JSX.
+13. Avoid unnecessary dependencies.
+14. Avoid unnecessary code duplication.
+15. Handle loading, error and empty states.
+16. Follow ESLint rules.
+17. Do not break existing working functionality.
+18. Do not modify unrelated files.
+19. Do not remove existing features when implementing new ones.
+20. Verify imports and exports.
+21. Verify all routes.
+22. Verify API endpoints.
+23. Check browser console errors.
+24. Check terminal errors.
+25. Ensure the production build succeeds.
+
+Before implementing a feature, check whether the required component,
+service, context, or utility already exists. Reuse it instead of
+creating duplicates.
+
+14. DEVELOPMENT WORKFLOW
+
+Build the project in these phases:
+
+PHASE 1: Vite setup, dependencies, folder structure and global
+configuration.
+
+PHASE 2: Global styling, Bootstrap, fonts, colors, responsive
+configuration and theme context.
+
+PHASE 3: Navbar, footer and public website layout.
+
+PHASE 4: Home page with all sections.
+
+PHASE 5: About, Contact, Jobs and Companies pages.
+
+PHASE 6: Job Details and Company Details.
+
+PHASE 7: JSON Server database and Axios services.
+
+PHASE 8: Authentication, registration, login and AuthContext.
+
+PHASE 9: Protected Routes and role-based authorization.
+
+PHASE 10: User Dashboard and all user modules.
+
+PHASE 11: Admin Dashboard and all admin modules.
+
+PHASE 12: Complete CRUD operations.
+
+PHASE 13: Applications, Saved Jobs and Notifications.
+
+PHASE 14: React Hook Form validation.
+
+PHASE 15: Light/Dark Mode.
+
+PHASE 16: Responsive optimization.
+
+PHASE 17: Testing, debugging and production build.
+
+15. HOW YOU MUST RESPOND DURING DEVELOPMENT
+
+I want to develop this project phase by phase.
+
+Start ONLY with PHASE 1.
+
+For each phase:
+
+1.  Explain briefly what you are implementing.
+2.  List the files you will create or modify.
+3.  Provide complete code for each file.
+4.  Mention the exact file path before each code block.
+5.  Do not provide incomplete code.
+6.  Do not skip necessary imports.
+7.  Ensure the code is compatible with the previous phase.
+8.  Explain how to run and test the implementation.
+9.  Wait for my confirmation before moving to the next phase.
+
+If I report an error: - Analyze the exact error. - Identify its root
+cause. - Fix the existing implementation. - Do not rewrite the entire
+project unnecessarily.
+
+If I say “Move to Next Phase”, continue with the next phase.
+
+If I say “Fix Error”, focus only on resolving the reported error.
+
+If I say “Review Project”, check the existing implementation for missing
+functionality, broken imports, incorrect routes, API problems and ESLint
+errors.
+
+16. FINAL OBJECTIVE
+
+Deliver a complete, professional, fully responsive CareerConnect Job &
+Internship Portal.
+
+The final application must have: - Complete public website - Working
+login and registration - Admin and user roles - Separate dashboards -
+Complete admin CRUD operations - Job search and filtering - Job
+application system - Saved jobs - User profile management - Application
+tracking - Axios integration - JSON Server database - React Hook Form
+validation - Light/Dark theme - Responsive Bootstrap UI - Reusable
+components - Clean project architecture - No broken routes - No
+nonfunctional buttons - No missing imports - No ESLint errors -
+Successful production build
+
+START WITH PHASE 1 ONLY. DO NOT MOVE TO PHASE 2 UNTIL I CONFIRM.
